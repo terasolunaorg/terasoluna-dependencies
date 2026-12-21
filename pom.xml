@@ -303,17 +303,6 @@
                 <version>${groovy.version}</version>
             </dependency>
             <dependency>
-                <groupId>org.codehaus.groovy.modules.http-builder</groupId>
-                <artifactId>http-builder</artifactId>
-                <version>${http-builder.version}</version>
-                <exclusions>
-                    <exclusion>
-                        <groupId>commons-logging</groupId>
-                        <artifactId>commons-logging</artifactId>
-                    </exclusion>
-                </exclusions>
-            </dependency>
-            <dependency>
                 <groupId>ch.qos.logback.contrib</groupId>
                 <artifactId>logback-mongodb-classic</artifactId>
                 <version>${logback-mongodb-classic.version}</version>
